@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+Fitter
+scipy
+openpyxl
+setuptools>=75.0.0
